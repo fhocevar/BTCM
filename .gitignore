@@ -1,0 +1,11 @@
+@"
+.vs/
+bin/
+obj/
+*.suo
+*.user
+*.cache
+*.dll
+*.exe
+*.pdb
+"@ | Out-File -Encoding utf8 .gitignore
